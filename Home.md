@@ -1,3 +1,1 @@
-Welcome to the mts-technonatura wiki!
-
-this will be the website project documentation
+Please visit [this wiki](https://github.com/madrasah-techonatura/mts-technonatura/wiki) to see the documentation
